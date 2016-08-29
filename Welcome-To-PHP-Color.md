@@ -1,15 +1,9 @@
 # Excuse our dust&hellip; This wiki is still being developed.
 
 
-## PHP Color &nbsp; [![License](https://img.shields.io/badge/license-MIT-brightgreen.svg?style=flat-square)](https://njordon.mit-license.org/@2016) [![Travis Build Status](https://img.shields.io/travis/ProjectCleverWeb/PHP-Color.svg?maxAge=2592000&style=flat-square)](https://travis-ci.org/ProjectCleverWeb/PHP-Color) [![Scrutinizer Code Quality](https://img.shields.io/scrutinizer/g/ProjectCleverWeb/PHP-Color.svg?maxAge=2592000&style=flat-square)](https://scrutinizer-ci.com/g/ProjectCleverWeb/PHP-Color/) [![Scrutinizer Code Coverage](https://img.shields.io/scrutinizer/coverage/g/ProjectCleverWeb/PHP-Color.svg?maxAge=2592000&style=flat-square)](https://scrutinizer-ci.com/g/ProjectCleverWeb/PHP-Color/) [![Code Climate Code GPA](https://img.shields.io/codeclimate/github/kabisaict/flow.svg?maxAge=2592000&style=flat-square)](https://codeclimate.com/github/ProjectCleverWeb/PHP-Color)
+## PHP Color
 
 This is a PHP 7 (and PHP 5!) library for working with RGB, HSL, HSB/HSV, Hexadecimal, and CMYK colors. Create schemes, modify specific color properties, easily convert between color spaces, and make color suggestions quickly and easily with this stand-alone library.
-
-### Download:
-
-[![GitHub release](https://img.shields.io/github/release/ProjectCleverWeb/PHP-Color.svg?maxAge=2592000&style=flat-square)](https://github.com/ProjectCleverWeb/PHP-Color/releases)
-
-Copyright &copy; 2016 Nicholas Jordon &mdash; All Rights Reserved
 
 ## Features
 
@@ -21,3 +15,20 @@ Copyright &copy; 2016 Nicholas Jordon &mdash; All Rights Reserved
 * Find the contrast between 2 colors.
 * Dynamically generate random colors, including for specific color ranges.
 * All errors are recoverable, and errors can be triggered as exceptions (default), using `trigger_error()`, or can be turned off for all instances.
+
+## Table Of Contents
+
+- **[Getting Started](#) &ndash;** (Installation &amp; Setup)
+- **[Error Handling](#)**
+- **[Optimization &amp; Caching](#)**
+- **[Importing A Color](#)**
+- **[The Alpha Channel](#)**
+- **[Generating A Random Color](#)**
+- **[Getting A Color's Attributes](#)**
+- **[Determining If A Color Is Light Or Dark](#)**
+- **[Convertions](#)** (CSS, Websafe)
+- **[Modify A Color](#)**
+- **[Creating Schemes](#)** (Mathematical &amp; YIQ)
+- **[Gradients &amp; Color Ranges](#)** 
+- **[Misc. Features](#)** (Invert, Blend, Regulate Values, YIQ Score)
+- **[Serialization](#)**
