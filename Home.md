@@ -1,5 +1,8 @@
-# Excuse our dust&hellip; This wiki is still being developed.
+# Welcome To PHP Color
 
+### Excuse our dust&hellip; This wiki is still being developed.
+
+---
 
 ## PHP Color
 
