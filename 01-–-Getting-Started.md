@@ -19,4 +19,4 @@ While this is optional, it is recommended to use PHP's <code>use &hellip; as &he
 use projectcleverweb\color\main as color;
 ```
 
-<p align="center"><br><a href="https://github.com/ProjectCleverWeb/PHP-Color/wiki/02-%E2%80%93-Error-Handling"><img src="https://img.shields.io/badge/Next%20Page-02%20%E2%80%93%20Error%20Handling-blue.svg?style=flat-square" alt="Next Page"></a></p>
+<p align="center"><br><a href="https://github.com/ProjectCleverWeb/PHP-Color/wiki"><img src="https://img.shields.io/badge/Previous%20Page-Wiki%20Home-blue.svg?style=flat-square" alt="Previous Page - Wiki Home"></a> &nbsp; &nbsp; <a href="https://github.com/ProjectCleverWeb/PHP-Color/wiki/02-%E2%80%93-Error-Handling"><img src="https://img.shields.io/badge/Next%20Page-02%20%E2%80%93%20Error%20Handling-blue.svg?style=flat-square" alt="Next Page - Error Handling"></a></p>
