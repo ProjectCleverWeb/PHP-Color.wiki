@@ -19,17 +19,17 @@ This is a PHP 7 (and PHP 5!) library for working with RGB, HSL, HSB/HSV, Hexadec
 
 ## Table Of Contents
 
-- **[Getting Started](#) &ndash;** (Installation &amp; Setup)
-- **[Error Handling](#)**
-- **[Optimization &amp; Caching](#)**
-- **[Importing A Color](#)**
-- **[The Alpha Channel](#)**
-- **[Generating A Random Color](#)**
-- **[Getting A Color's Attributes](#)**
-- **[Determining If A Color Is Light Or Dark](#)**
-- **[Convertions](#)** (CSS, Websafe)
-- **[Modify A Color](#)**
-- **[Creating Schemes](#)** (Mathematical &amp; YIQ)
-- **[Gradients &amp; Color Ranges](#)** 
-- **[Misc. Features](#)** (Invert, Blend, Regulate Values, YIQ Score)
-- **[Serialization](#)**
+- **[01 &ndash; Getting Started](https://github.com/ProjectCleverWeb/PHP-Color/wiki/01-%E2%80%93-Getting-Started) &ndash;** (Installation &amp; Setup)
+- **[02 &ndash; Error Handling](#)**
+- **[03 &ndash; Optimization &amp; Caching](#)**
+- **[04 &ndash; Importing A Color](#)**
+- **[05 &ndash; The Alpha Channel](#)**
+- **[06 &ndash; Generating A Random Color](#)**
+- **[07 &ndash; Getting A Color's Attributes](#)**
+- **[08 &ndash; Determining If A Color Is Light Or Dark](#)**
+- **[09 &ndash; Convertions](#)** (CSS, Websafe)
+- **[10 &ndash; Modify A Color](#)**
+- **[11 &ndash; Creating Schemes](#)** (Mathematical &amp; YIQ)
+- **[12 &ndash; Gradients &amp; Color Ranges](#)** 
+- **[13 &ndash; Misc. Features](#)** (Invert, Blend, Regulate Values, YIQ Score)
+- **[14 &ndash; Serialization](#)**
