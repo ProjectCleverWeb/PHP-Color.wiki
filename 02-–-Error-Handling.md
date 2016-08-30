@@ -1,6 +1,11 @@
-Error handling in PHP-Color has 3 states: Exceptions, Standard Errors, and Disabled. **By default**, all errors are reported via throwing exceptions.
+Error handling in PHP-Color has 3 states:
+- Exceptions
+- Standard Errors
+- Disabled.
 
-#### Notice: All errors are recoverable. All errors will use some type default behavior, that will allow the application to continue running. (Given you properly catch exceptions)
+**By default**, all errors are reported via throwing exceptions.
+
+### Notice: All errors are recoverable. All errors will use some type default behavior, that will allow the application to continue running. (Given you properly catch exceptions)
 
 ## Exceptions
 Configuring:
