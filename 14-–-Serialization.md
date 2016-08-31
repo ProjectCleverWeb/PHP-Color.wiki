@@ -1,1 +1,1 @@
-<p align="center"><br><a href="https://github.com/ProjectCleverWeb/PHP-Color/wiki/13-%E2%80%93-Misc.-Features"><img src="https://img.shields.io/badge/Next%20Page-13%20%E2%80%93%20Misc.%20Features-blue.svg?style=flat-square" alt="Previous Page - Misc. Features"></a></p>
+<p align="center"><br><a href="https://github.com/ProjectCleverWeb/PHP-Color/wiki/13-%E2%80%93-Misc.-Features"><img src="https://img.shields.io/badge/Previous%20Page-13%20%E2%80%93%20Misc.%20Features-blue.svg?style=flat-square" alt="Previous Page - Misc. Features"></a></p>
