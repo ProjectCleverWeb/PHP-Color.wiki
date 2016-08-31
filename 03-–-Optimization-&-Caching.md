@@ -6,7 +6,13 @@ There are plenty of times where going through the trouble of optimizing how you 
 Generally speaking, this library can perform most of the `main` class methods over 10,000 times in a second. However, when it come to schemes and gradients it takes considerably longer. Caching was introduced specifically to help combat this issue, but there are still some cases where even that can't help you.
 
 ## Utilizing Under-The-Hood Functionality.
-Bla Bla Bla
+For some situations, it may be better to use some of the underlying classes rather than routing through the `main` class. 
+
+### Conversions
+If you are only converting a color between spectrums and don't care about the rest of the features, it is always better to use the `convert` class instead of going through the `main` class. However unlike the `main` class, the `convert` class won't magically handle the in-between conversions for you.
+
+#### Through The `main` Class
+
 
 ## Caching
 Bla Bla Bla
