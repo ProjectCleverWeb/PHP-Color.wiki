@@ -3,7 +3,7 @@ This section is great for both making the library run faster and understand how 
 ## When To Optimize
 There are plenty of times where going through the trouble of optimizing how you use a library can pay off. For this library, I would recommend going through the effort only if it is possible for your application to work with more than 500 instances of the `main` class at once.
 
-Generally speaking, this library can perform most of the `main` class methods over 10,000 times in a second. However, when it come to schemes and gradients it takes considerably longer. Caching was introduced specifically to help combat this issue, but there are still some cases where even that can't help you.
+Generally speaking, this library can perform most of the `main` class methods over 10,000 times in a second. However, when it comes to schemes and gradients it takes considerably longer. Caching was introduced specifically to help combat this issue, but there are still plenty of cases where even that can't help you.
 
 ## Utilizing Under-The-Hood Functionality.
 For some situations, it may be better to use some of the underlying classes rather than routing through the `main` class. The result will be faster calculations and fewer resources used. This comes at the cost of some additional development time.
@@ -32,6 +32,6 @@ echo convert::($rgb['r'], $rgb['g'], $rgb['b']);
 ```
 
 ## Caching
-Caching within PHP Color is used to temporarily store recently generated values, at the cost of some additional ram. The vast majority of the time the benefits are well worth the cost. However, if you have more time than ram power, you may benefit​ from turning off caching.
+Caching within PHP Color is used to temporarily store recently generated values, at the cost of some additional ram. The vast majority of the time the benefits are well worth the cost. However, if you have more time than RAM, you may benefit​ from turning off caching.
 
 <p align="center"><br><a href="https://github.com/ProjectCleverWeb/PHP-Color/wiki/02-%E2%80%93-Error-Handling"><img src="https://img.shields.io/badge/Previous%20Page-02%20%E2%80%93%20Error%20Handling-blue.svg?style=flat-square" alt="Previous Page - Error Handling"></a> &nbsp; &nbsp; <a href="https://github.com/ProjectCleverWeb/PHP-Color/wiki/04-%E2%80%93-Importing-A-Color"><img src="https://img.shields.io/badge/Next%20Page-04%20%E2%80%93%20Importing%20A%20Color-blue.svg?style=flat-square" alt="Next Page - Importing A Color"></a></p>
