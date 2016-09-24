@@ -43,6 +43,6 @@ $color->cache(FALSE);
 ```
 
 ## Cloning
-You should always avoid 
+You should always avoid making different instances for the same color. But if you need to, you should use PHP's [clone keyword](http://php.net/manual/en/language.oop5.cloning.php) instead of recreating the instance through the constructor.
 
 <p align="center"><br><a href="https://github.com/ProjectCleverWeb/PHP-Color/wiki/02-%E2%80%93-Error-Handling"><img src="https://img.shields.io/badge/Previous%20Page-02%20%E2%80%93%20Error%20Handling-blue.svg?style=flat-square" alt="Previous Page - Error Handling"></a> &nbsp; &nbsp; <a href="https://github.com/ProjectCleverWeb/PHP-Color/wiki/04-%E2%80%93-Importing-A-Color"><img src="https://img.shields.io/badge/Next%20Page-04%20%E2%80%93%20Importing%20A%20Color-blue.svg?style=flat-square" alt="Next Page - Importing A Color"></a></p>
