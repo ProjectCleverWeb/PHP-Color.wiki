@@ -1,4 +1,4 @@
-This section is great for both making the library run faster and understand how it works under-the-hood. **However**, it is not required in order to use the library.
+This section is great for both making the library run faster and understand how it works under-the-hood. **However**, it is not required in order to use the library, so feel free to skip this section if you feel it won't apply to your situation.
 
 ## When To Optimize
 There are plenty of times where going through the trouble of optimizing how you use a library can pay off. For this library, I would recommend going through the effort only if it is possible for your application to work with more than 500 instances of the `main` class at once.
