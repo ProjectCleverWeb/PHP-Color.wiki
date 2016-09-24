@@ -9,7 +9,7 @@ This is a PHP 7 (and PHP 5!) library for working with RGB, HSL, HSB/HSV, Hexadec
 ## Features
 
 * Convert any color between the RGB, HSL, HSB/HSV, Hexadecimal, and CMYK color spectrums.
-* Dynamically generate 10 different color scheme algorithms for any color, with optional YIQ weights. (That's 331,627,500 possible schemes!)
+* Dynamically generate 10 different color scheme algorithms for any color, 8 of which have optional YIQ weights. (That's 301,989,888 possible schemes!)
 * Check whether a color appears visually dark or light. (uses [YIQ](https://en.wikipedia.org/wiki/YIQ) weights for better accuracy)
 * Easily modify a color's hue, saturation, light, red, green, blue, and alpha (transparency) values.
 * Generate CSS values on the fly
