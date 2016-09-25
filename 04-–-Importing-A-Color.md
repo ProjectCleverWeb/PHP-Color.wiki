@@ -68,12 +68,20 @@ $color->alpha(50);
 ```
 
 ## Handling Import Errors
-RGB colors can only be imported as arrays with the keys set to 'r', 'g', and 'b' respectively.
+When error occurs with an import, an error will be triggered and the color will be set to black (#000000);
 
 ```php
 use \projectcleverweb\color\main as color;
 
-$color = new color(['r' => 255, 'g' => 0, 'b' => 0]);
+try {
+	$color = new color(['invalid input']);
+} catch (\projectcleverweb\color\exception $e) {
+	// Handle Error
+	var_dump($e);
+}
+
+// Output: 000000
+echo $color->hex();
 ```
 
 <p align="center"><br><a href="https://github.com/ProjectCleverWeb/PHP-Color/wiki/03-%E2%80%93-Optimization-&-Caching"><img src="https://img.shields.io/badge/Previous%20Page-03%20%E2%80%93%20Optimization%20&%20Caching-blue.svg?style=flat-square" alt="Previous Page - Optimization & Caching"></a> &nbsp; &nbsp; <a href="https://github.com/ProjectCleverWeb/PHP-Color/wiki/05-%E2%80%93-The-Alpha-Channel"><img src="https://img.shields.io/badge/Next%20Page-05%20%E2%80%93%20The%20Alpha%20Channel-blue.svg?style=flat-square" alt="Next Page - The Alpha Channel"></a></p>
